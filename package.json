@@ -1,0 +1,16 @@
+{
+  "name": "crop-frame-studio",
+  "productName": "Crop & Frame Studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Crop local images to common aspect ratios with drag positioning, rule-of-thirds guides, and a configurable border.",
+  "main": "main.cjs",
+  "type": "module",
+  "scripts": {
+    "start": "electron .",
+    "test": "electron . --verify --disable-gpu"
+  },
+  "devDependencies": {
+    "electron": "45.3.0"
+  }
+}
