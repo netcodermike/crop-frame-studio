@@ -17,7 +17,7 @@ The first command installs the locked dependencies. The second opens the desktop
 
 ## Use the app
 
-Open a local raster image or start with the sample. Pick a square, portrait, widescreen, or classic aspect ratio. Drag to place the crop and use Zoom to adjust its size. Set the frame width in output pixels and export the cropped PNG.
+Open a local raster image or start with the sample. Pick a square, portrait, widescreen, or classic aspect ratio. Drag to place the crop, use **Center crop** to reset its position, or toggle **Rule-of-thirds guides** to inspect the result. Set the frame width in output pixels. The preview and PNG place the frame outside the cropped image.
 
 Images larger than 2400 pixels on their longest side are scaled on import. The selected aspect ratio applies inside the decorative border.
 
@@ -32,6 +32,7 @@ Images larger than 2400 pixels on their longest side are scaled on import. The s
 
 ```sh
 npm test
+node --test tool.test.js
 ```
 
 The test starts an offscreen Electron window, changes a real editor control, verifies the resulting artwork, and checks the encoded export. On a headless Linux host with Xvfb, use `xvfb-run -a npm test`.
