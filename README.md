@@ -36,3 +36,9 @@ node --test tool.test.js
 ```
 
 The test starts an offscreen Electron window, changes a real editor control, verifies the resulting artwork, and checks the encoded export. On a headless Linux host with Xvfb, use `xvfb-run -a npm test`.
+
+## Exact crop anchors
+
+Choose one of nine crop anchors to align both axes exactly. The anchor follows changes to zoom and aspect ratio. Drag to switch to free placement or center the crop to restore the middle preset.
+
+![Web preview of the new controls](docs/study.webp)
